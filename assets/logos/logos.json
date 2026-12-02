@@ -1083,5 +1083,20 @@
     "file": "matific.png",
     "w": 48,
     "h": 48
+  },
+  "carazo-enterprise-sl": {
+    "file": "carazo-enterprise-sl.png",
+    "w": 192,
+    "h": 192
+  },
+  "remofirst": {
+    "file": "remofirst.png",
+    "w": 256,
+    "h": 256
+  },
+  "aberi": {
+    "file": "aberi.png",
+    "w": 192,
+    "h": 192
   }
 }
