@@ -1098,5 +1098,20 @@
     "file": "aberi.png",
     "w": 192,
     "h": 192
+  },
+  "salescaptain": {
+    "file": "salescaptain.png",
+    "w": 256,
+    "h": 256
+  },
+  "carry1st": {
+    "file": "carry1st.png",
+    "w": 32,
+    "h": 32
+  },
+  "mash": {
+    "file": "mash.png",
+    "w": 64,
+    "h": 64
   }
 }
