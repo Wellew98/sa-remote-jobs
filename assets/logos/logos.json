@@ -1113,5 +1113,15 @@
     "file": "mash.png",
     "w": 64,
     "h": 64
+  },
+  "valsoft-corporation": {
+    "file": "valsoft-corporation.png",
+    "w": 64,
+    "h": 64
+  },
+  "stadium": {
+    "file": "stadium.png",
+    "w": 192,
+    "h": 192
   }
 }
