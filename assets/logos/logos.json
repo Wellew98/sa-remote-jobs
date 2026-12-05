@@ -1123,5 +1123,10 @@
     "file": "stadium.png",
     "w": 192,
     "h": 192
+  },
+  "focus-lab": {
+    "file": "focus-lab.png",
+    "w": 256,
+    "h": 256
   }
 }
