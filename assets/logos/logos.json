@@ -1128,5 +1128,10 @@
     "file": "focus-lab.png",
     "w": 256,
     "h": 256
+  },
+  "cognna": {
+    "file": "cognna.png",
+    "w": 256,
+    "h": 256
   }
 }
