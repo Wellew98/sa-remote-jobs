@@ -1133,5 +1133,10 @@
     "file": "cognna.png",
     "w": 256,
     "h": 256
+  },
+  "africlimate-ai": {
+    "file": "africlimate-ai.png",
+    "w": 1066,
+    "h": 800
   }
 }
