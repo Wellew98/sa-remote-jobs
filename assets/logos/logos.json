@@ -1143,5 +1143,10 @@
     "file": "pressure-washing-marketing-pros.png",
     "w": 192,
     "h": 192
+  },
+  "workmotion": {
+    "file": "workmotion.png",
+    "w": 256,
+    "h": 256
   }
 }
