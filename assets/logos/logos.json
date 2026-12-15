@@ -1148,5 +1148,10 @@
     "file": "workmotion.png",
     "w": 256,
     "h": 256
+  },
+  "gridlines": {
+    "file": "gridlines.webp",
+    "w": 38144,
+    "h": 0
   }
 }
